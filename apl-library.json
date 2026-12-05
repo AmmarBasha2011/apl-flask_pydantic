@@ -1,0 +1,20 @@
+{
+  "name": "flask_pydantic",
+  "package": "Flask-Pydantic",
+  "version": "1.0.0",
+  "title": "مكتبة flask_pydantic — مكتبة flask_pydantic للغة APL للغة APL",
+  "description": "مكتبة flask_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة flask_pydantic.",
+  "entry": "flask_pydantic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Flask-Pydantic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_pydantic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_pydantic"
+}
